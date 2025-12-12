@@ -117,10 +117,10 @@ Sub ButtonSaveAs_Click()
     End If
     
     ' Open the template file again and close it
-    Application.DisplayAlerts = False
-    Workbooks.Open strTemplatePath
-    Workbooks(Dir(strTemplatePath)).Close SaveChanges:=False
-    Application.DisplayAlerts = True
+    'Application.DisplayAlerts = False
+    'Workbooks.Open strTemplatePath
+    'Workbooks(Dir(strTemplatePath)).Close SaveChanges:=False
+    'Application.DisplayAlerts = True
     
     ' The new workbook remains open
     ' Select the Introduction sheet
